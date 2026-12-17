@@ -1,10 +1,8 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-
-
-
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Демо-игры</title>
-<meta name="claude:search" content="Мобильные демо-игры на виртуальные TON: мины, ракета, апгрейд, арена, plinko, колесо и кейсы. Есть профиль со статистикой, инвентарём, промокодами и переключателем языка RU/EN. Тёмный игровой интерфейс, как мини-приложение Telegram.">
-
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
 :root{color-scheme:dark;--bg:#0c0e1e;--card:#141830;--card2:#1c2040;--tx:#fff;--mut:#8f97c4;--pri:#6c63ff;--ok:#2ee59d;--bad:#ff4d6d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
@@ -313,7 +311,7 @@ nav button.on{background:linear-gradient(135deg,#8c80ff,#4f3df0);box-shadow:0 4p
 #mb.g,#rb.g{border-radius:22px;padding:17px;font-size:19px}
 @keyframes bbf{from{opacity:0}}@keyframes bbu{from{transform:translateY(60px);opacity:0}}
 .gc.im[onclick="go('plinko')"],.gc.im[onclick="go('mines')"],.gc.im[onclick="go('arena')"]{background-size:106%;background-position:center}
-</style><div id="ldr" aria-label="Загрузка"><div class="sc"><div class="cu" id="ldc"></div></div><div class="bw"><div class="bt">Загрузка… <b id="ldp">0%</b></div><div class="bar"><i id="ldb"></i></div></div></div>
+</style></head><body><div id="ldr" aria-label="Загрузка"><div class="sc"><div class="cu" id="ldc"></div></div><div class="bw"><div class="bt">Загрузка… <b id="ldp">0%</b></div><div class="bar"><i id="ldb"></i></div></div></div>
 <script>
 (function(){
 var L=document.getElementById('ldr'),C=document.getElementById('ldc');if(!L||!C)return;
@@ -1836,6 +1834,4 @@ function onClick(e){var el=e.target.closest('[data-a]');if(!el||el.tagName==='SE
 })();
 
 </script>
-
-
 </body></html>
