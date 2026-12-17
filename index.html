@@ -1,8 +1,10 @@
-<!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+
+
+
 <title>Демо-игры</title>
-<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<meta name="claude:search" content="Мобильные демо-игры на виртуальные TON: мины, ракета, апгрейд, арена, plinko, колесо и кейсы. Есть профиль со статистикой, инвентарём, промокодами и переключателем языка RU/EN. Тёмный игровой интерфейс, как мини-приложение Telegram.">
+
 <style>
 :root{color-scheme:dark;--bg:#0c0e1e;--card:#141830;--card2:#1c2040;--tx:#fff;--mut:#8f97c4;--pri:#6c63ff;--ok:#2ee59d;--bad:#ff4d6d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
@@ -219,7 +221,7 @@ nav button.on{background:linear-gradient(135deg,#8c80ff,#4f3df0);box-shadow:0 4p
 .om svg{width:20px;height:20px}
 .orw{position:relative;cursor:pointer;transition:transform .12s}.orw:active{transform:scale(.97)}.ork{display:block;margin-top:6px;padding:4px 0;border-radius:10px;background:#ffffff14;font-size:11px;font-weight:800;color:#c9cdf5}.orw.kp{outline:2px solid #2ee59d;outline-offset:1px}.orw.kp .ork{background:#2ee59d;color:#061a0c}.invs{display:flex;justify-content:space-between;align-items:center;margin:16px 2px 8px}.invs b{font-size:18px}.invsl{margin-top:9px;width:100%}
 .stt{font-size:26px;font-weight:900;margin:4px 2px 12px}.stb{display:flex;gap:14px;align-items:center;padding:16px;border-radius:22px;background:linear-gradient(135deg,#222436,#17192c);border:1px solid #c9a85a55}.sti{display:block;width:64px;height:64px;flex:none;border-radius:16px;background:#212341 center/cover no-repeat}.stl{color:var(--mut);font-size:13px;font-weight:700}
-.pf{display:flex;align-items:center;gap:14px;padding:14px;border-radius:20px;background:linear-gradient(180deg,#1a2041d0,#10142dd0);border:1px solid #ffffff14;margin-bottom:12px}
+.pf{position:relative;display:flex;align-items:center;gap:14px;padding:24px 14px;border-radius:20px;background:linear-gradient(180deg,#1a2041d0,#10142dd0);border:1px solid #ffffff14;margin-bottom:12px}
 .pfa{flex:0 0 auto;width:68px;height:68px;border-radius:50%;border:3px solid #8b7de0;background:linear-gradient(135deg,#23284c,#121533);display:flex;align-items:center;justify-content:center;font-size:36px;overflow:hidden}
 .pfa img,.ava img{width:100%;height:100%;object-fit:cover}
 .pfi{min-width:0;display:flex;flex-direction:column;gap:3px}.pfn{font-size:20px;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -254,14 +256,14 @@ nav button.on{background:linear-gradient(135deg,#8c80ff,#4f3df0);box-shadow:0 4p
 .ugr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-height:58vh;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:2px}
 .ugr .utc{width:auto;position:relative;padding:6px 4px 8px;align-items:center}.ugr .utc small{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ugr .utc .bxk{width:62px;height:62px}
 .uxb{position:absolute;top:4px;right:4px;z-index:1;background:#080b1ee6;border:1px solid var(--c);color:#fff;border-radius:9px;padding:1px 6px;font-size:11px;font-style:normal;font-weight:800}
-.promo{background:linear-gradient(180deg,#1a2041d0,#10142dd0);border:1px solid #ffffff14;border-radius:20px;padding:12px;margin-bottom:12px}
+.promo{background:linear-gradient(180deg,#1a2041d0,#10142dd0);border:1px solid #ffffff14;border-radius:20px;padding:13px 14px 14px;margin-bottom:12px}.promo .stt{font-size:17px;margin:0 0 9px}.promom:empty{display:none}
 .promo .stt{margin:0 0 10px;font-size:17px}
 .promor{display:flex;gap:8px;align-items:stretch}
 .promo input{flex:1;min-width:0;width:auto;background:#0c0e1e;border:1px solid #ffffff1f;border-radius:14px;padding:12px 14px;font-size:16px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#fff}
 .promo input::placeholder{text-transform:none;font-weight:600;letter-spacing:0;color:var(--mut)}
 .promo input:focus{border-color:#8c80ff}
 .promo .btn{width:auto;flex:none;padding:0 16px;font-size:15px}
-.promom{min-height:18px;margin-top:8px;font-size:13px;font-weight:700;color:var(--mut)}
+.promom{margin-top:6px;font-size:13px;font-weight:700;color:var(--mut)}
 .promom.ok{color:#2ee59d}.promom.bad{color:#ff4d6d}
 .lbs{color:var(--mut);font-size:13px;font-weight:600;margin:-4px 0 12px}
 .lbl{display:flex;flex-direction:column;gap:8px}
@@ -277,7 +279,41 @@ nav button.on{background:linear-gradient(135deg,#8c80ff,#4f3df0);box-shadow:0 4p
 .lbv{flex:none;display:flex;align-items:center;font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}
 .lbv .ton{width:16px;height:16px;margin:0 0 0 5px}
 .lbr.me.lbpin{background:#1d1a52;box-shadow:0 8px 20px #000a,0 0 0 1px #8b7de066}.lbpin{position:sticky;bottom:calc(76px + env(safe-area-inset-bottom,0px));margin-top:10px;z-index:5}
-</style></head><body><div id="ldr" aria-label="Загрузка"><div class="sc"><div class="cu" id="ldc"></div></div><div class="bw"><div class="bt">Загрузка… <b id="ldp">0%</b></div><div class="bar"><i id="ldb"></i></div></div></div>
+.bbm{position:fixed;inset:0;z-index:70;display:none;align-items:flex-end;justify-content:center;background:#000a}
+.bbm.on{display:flex;animation:bbf .2s}
+.bbc{width:min(520px,100%);max-height:92dvh;overflow-y:auto;background:#1c1c1e;border-radius:28px 28px 0 0;color:#fff;padding:0 16px calc(18px + env(safe-area-inset-bottom,0px));animation:bbu .28s cubic-bezier(.2,.9,.3,1)}
+.bbh{display:flex;align-items:center;justify-content:space-between;padding:16px;margin:0 -16px 16px;border-bottom:1px solid #3a3a3c;font-size:22px;font-weight:500}
+.bbx{width:44px;height:44px;border-radius:50%;border:0;background:#2c2c2e;color:#fff;font-size:18px;cursor:pointer;padding:0}
+.bbc .bxt{display:flex;gap:0;background:#2a2a2c;border-radius:20px;padding:5px;margin:0 0 14px}
+.bbc .bxt .chip{flex:1;border:0;background:none;box-shadow:none;border-radius:16px;padding:13px 0;font-size:17px;font-weight:700;color:#8e8e93}
+.bbc .bxt .chip.on{background:#a855f7;color:#fff}
+.bbcard{background:#2a2a2c;border:1px solid #3a3a3c;border-radius:26px;padding:16px}
+.bbrow{display:flex;justify-content:space-between;align-items:center;font-size:17px;margin-bottom:18px}
+.bbrow b{display:flex;align-items:center;font-size:24px;font-variant-numeric:tabular-nums}
+.bbrow .ton,.bbin .ton{width:22px;height:22px;margin:0 0 0 8px;flex:none}
+.bbl{display:block;font-size:17px;margin-bottom:10px}
+.bbin{position:relative}
+.bbc #bet{width:100%;box-sizing:border-box;background:#1f1f21;border:1px solid #3a3a3c;border-radius:22px;padding:19px 48px;text-align:center;font-size:21px;font-weight:700;color:#fff;outline:none;text-transform:none;letter-spacing:0}
+.bbc #bet::placeholder{color:#8e8e93}
+.bbin .ton{position:absolute;right:18px;top:50%;transform:translateY(-50%);margin:0}
+.bbch{display:flex;gap:8px;margin-top:10px}
+.bbc .bbch .chip{flex:1;padding:11px 0;background:#3a3a3c;border:0;box-shadow:none;border-radius:14px;color:#fff;font-size:16px}
+.bbc .bxp{flex-wrap:wrap;overflow-x:hidden;overflow-y:auto;max-height:260px;margin:0 0 6px;padding:8px 6px}
+.bbl{color:#fff!important}
+.bbc #bet::-webkit-inner-spin-button,.bbc #bet::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.bbc #bet{-moz-appearance:textfield}
+.bbc .bxn{background:#2a2a2c}
+.bbc .bxe{width:100%;display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 4px 8px;text-align:center;color:#b5b5ba;font-size:16px}
+.bbc .bxe b{font-size:24px;color:#38a8f5}
+.bbc .bxei{width:84px;height:84px;border-radius:24px;background:linear-gradient(135deg,#12a8f0,#4a7df5);display:flex;align-items:center;justify-content:center;font-size:40px;font-style:normal}
+.bbk{border:0;border-radius:18px;background:#3a3a3c;color:#fff;font-size:16px;font-weight:600;padding:14px 26px;margin-top:6px;cursor:pointer}
+.bbmsg{min-height:22px;color:#ff6b7a;font-weight:700;font-size:14px;text-align:center;margin-top:10px}
+.bbgo{width:100%;border:0;border-radius:22px;padding:20px;font-size:19px;font-weight:800;color:#fff;background:linear-gradient(90deg,#4aa3e0,#3a5fe0);cursor:pointer}
+.bbgo:disabled{background:linear-gradient(90deg,#4a5568,#384255);color:#c9d0de;cursor:default}
+#mb:not(.g),#rb:not(.g),#ab,#ub,#plb{background:linear-gradient(90deg,#4aa3e0,#3a5fe0)!important;box-shadow:0 6px 18px #3a5fe055!important;border-radius:22px;padding:17px;font-size:19px}
+#mb.g,#rb.g{border-radius:22px;padding:17px;font-size:19px}
+@keyframes bbf{from{opacity:0}}@keyframes bbu{from{transform:translateY(60px);opacity:0}}
+.gc.im[onclick="go('plinko')"],.gc.im[onclick="go('mines')"],.gc.im[onclick="go('arena')"]{background-size:106%;background-position:center}
+</style><div id="ldr" aria-label="Загрузка"><div class="sc"><div class="cu" id="ldc"></div></div><div class="bw"><div class="bt">Загрузка… <b id="ldp">0%</b></div><div class="bar"><i id="ldb"></i></div></div></div>
 <script>
 (function(){
 var L=document.getElementById('ldr'),C=document.getElementById('ldc');if(!L||!C)return;
@@ -324,6 +360,132 @@ requestAnimationFrame(tick);
 <main id="view"></main>
 </div>
 <nav id="nav"></nav>
+<script id="i18n">
+/* ===== ЯЗЫК / LANGUAGE (RU ⇄ EN) =====
+   Исходный язык интерфейса — русский. Английский накладывается на лету:
+   словарь фраз + наблюдатель DOM. Данные (названия подарков в инвентаре, ключи и т.д.)
+   остаются прежними — переводится только то, что видит игрок. */
+(function(){
+var D={
+/* --- навигация / общее --- */
+'Демо-игры':'Demo Games','Игры':'Games','Кейсы':'Cases','Лидерборд':'Leaderboard','Профиль':'Profile','Назад':'Back',
+'Баланс':'Balance','Ваш баланс':'Your balance','Доступный баланс':'Available balance','Текущий баланс':'Current balance',
+'Закрыть':'Close','Готово':'Done','Применить':'Apply','Сбросить':'Reset','Очистить':'Clear','Добавить':'Add','Задать':'Set','Продолжить':'Continue',
+'Загрузка…':'Loading…','Загрузка':'Loading','Скоро':'Soon','Обычный':'Common','Редкий':'Rare','Эпический':'Epic','Мифический':'Mythic','Легендарный':'Legendary','VIP-статус':'VIP status','Текущий':'Current','Максимальный уровень':'Max level','Новый уровень:':'New level:','Случайный шанс':'Random chance','Пусто':'Empty','Данные':'Data','Всего':'Total','Сумма':'Sum','Игра':'Game','Игрок':'Player','Вы':'You','Ты':'You','(вы)':'(you)',
+'Вкл':'On','Выкл':'Off','Звук':'Sound','ничего':'nothing','Случайно':'Random','Обычно':'Normal','Низкий':'Low','Средний':'Medium','Высокий':'High',
+/* --- игры --- */
+'Мины':'Mines','Ракетка':'Rocket','Ракета':'Rocket','Апгрейд':'Upgrade','АПГРЕЙД':'UPGRADE','Арена':'Arena','Plinko':'Plinko','Плинко':'Plinko','Колесо':'Wheel',
+'Открывай ячейки':'Open the cells','Быстрое открытие включено':'Quick open on','Быстрое открытие выключено':'Quick open off',
+'Быстрое открытие':'Quick open','Мина! Проигрыш':'Mine! You lose','Меньше мин':'Fewer mines','Больше мин':'More mines','Без мин':'No mines','Видеть мины':'See mines',
+'Меньше':'Less','Больше':'More','МЕНЬШЕ':'LESS','БОЛЬШЕ':'MORE','Раунд завершён':'Round over','Раунд идёт…':'Round in progress…','Новый раунд…':'New round…',
+'Лети!':'Fly!','Улетела на ×':'Flew away at ×','· улетела на ×':'· flew away at ×','улетела на ×':'flew away at ×','Краш на ×':'Crash at ×','Яркая ракета':'Bright Rocket',
+'Выбери NFT для ставки':'Pick an NFT to bet','Выбери приз':'Pick a prize','Нажми, чтобы выбрать':'Tap to choose','Улучшено':'Upgraded','Не улучшено':'Not upgraded',
+'Улучшить':'Upgrade','Множитель':'Multiplier','Множитель ×':'Multiplier ×','Шанс':'Chance','ШАНС':'CHANCE','Шанс %':'Chance %','Шанс x':'Chance x','Выплата x':'Payout x',
+'Всё или ничего':'All or nothing','Один шар':'One ball','Один раунд':'One round','Каждый шар':'Every ball','Каждый раунд':'Every round','Крутится…':'Spinning…','Ждём результат':'Waiting for result',
+'Делайте ставки…':'Place your bets…','Идёт раунд':'Round in progress','Ожидание раунда':'Waiting for round','Жди следующий раунд':'Wait for the next round','Выпало':'Landed','Выпало x':'Landed x',
+'МИМО':'MISS','Серый':'Gray','Красный':'Red','Синий':'Blue','Зелёный':'Green','Чёрный':'Black','чёрный':'black','Цвет':'Color','Цвет стрелки':'Arrow color',
+'Скорость вращения':'Spin speed','Быстрый':'Fast','Медленно':'Slow','Быстро':'Fast','Честность':'Fairness','Честная игра: результат выбирается случайно':'Fair play: the result is picked at random',
+'Как играть':'How to play','Как это работает':'How it works','Показать шаги ⌄':'Show steps ⌄','Скрыть шаги ⌃':'Hide steps ⌃',
+'Выберите множитель, укажите ставку и нажмите «Поставить». Если колесо остановится на цвете вашего множителя, вы получите ставку × множитель. Серый сектор — проигрыш для всех.':'Choose a multiplier, enter your bet and press “Place bet”. If the wheel stops on your multiplier’s color, you win your bet × the multiplier. The gray sector is a loss for everyone.',
+'Участники (':'Players (','Пока никто не поставил':'No bets yet','Нет соперников — ставка возвращена':'No opponents — bet refunded','Нужен хотя бы один соперник в раунде.':'At least one opponent is needed in the round.',
+'● Приём ставок':'● Accepting bets','● Бросок…':'● Rolling…','● Победил':'● Winner','Победил':'Winner',
+'Аня':'Anya','Артём':'Artyom','Дима':'Dima','Катя':'Katya','Иван':'Ivan','Соня':'Sonya','Рома':'Roma','Глеб':'Gleb','Вика':'Vika','Макс':'Max','Лёва':'Leva','Лёха':'Lyokha','Ромаш':'Romash','Ден':'Den','Олег':'Oleg','Ольга':'Olga',
+/* --- ставки --- */
+'Ставка':'Bet','Ставки':'Bets','Ставки:':'Bets:','Твоя ставка':'Your bet','Сумма ставки':'Bet amount','Сумма в TON':'Amount in TON','Сделать ставку':'Place bet','Поставить TON':'Bet TON','Поставить подарок':'Bet a gift','Поставить подарок ·':'Bet a gift ·','Поставить':'Place bet',
+'Ставка принята':'Bet accepted','Ставка принята · x':'Bet accepted · x','принята':'accepted','Ставка уже сделана':'Bet already placed','Сначала выбери ставку':'Pick a bet first','Недостаточно средств':'Insufficient funds',
+'Ставка проиграна':'Bet lost','ставка сгорела':'bet burned','Ставки в раунде:':'Bets in the round:','ставка':'bet','ставок':'bets','Забрал ·':'Cashed out ·','забрал':'cashed out','Забрано':'Collected','Забрать':'Collect','Выигрыш':'Win','Выигрыш +':'Win +','Выигрышей':'Wins','Победа · +':'Win · +','Победа! +':'Win! +','ПОБЕДА':'VICTORY','Проигрыш':'Loss','Проигрыш −':'Loss −','— проигрыш':'— loss','Я побеждаю':'I win','Я проигрываю':'I lose',
+'Минимальная ставка':'Minimum bet','Минимальная ставка 0,1':'Minimum bet 0.1','Максимальная ставка':'Maximum bet','Введите от 1 до 500':'Enter 1 to 500','Макс':'Max','Мин. больше макс.':'Min is greater than max.','Проверьте значения':'Check the values','Проверьте':'Check',
+'Нет подарков':'No gifts','Нет подарков для такой ставки — измени ставку':'No gifts for this bet — change the bet','Доля':'Share','Банк':'Pot','БАНК':'POT','Итог':'Result','Ещё раз':'Again','Открыть':'Open','Открыть за':'Open for','Открыть кейсы':'Open cases','Сумма ставки':'Bet amount',
+'Демо: ставки подарками недоступны':'Demo: gift bets unavailable','Демо: бот не подключён':'Demo: bot not connected',
+/* --- кейсы / инвентарь --- */
+'Кейс «':'Case “','Кейс пока пуст':'Case is empty for now','Кейсы — шансы предметов':'Cases — item odds','Содержимое ·':'Contents ·','Самый дорогой из кейса':'Most expensive from the case','Подарок':'Gift','NFT подарки':'NFT gifts','NFT потеряно':'NFT lost',
+'Экономный':'Economy','Королевский':'Royal','Новогодний':'New Year','Ограбление':'Heist','Хеппи бездей':'Happy Birthday','Праздничный торт':'Festive Cake','Рюкзак':'Backpack','рюкзак':'backpack','Инвентарь ·':'Inventory ·','Инвентарь':'Inventory','В инвентаре:':'In inventory:','в инвентаре':'in inventory',
+'Добавлено в инвентарь':'Added to inventory','Добавлено:':'Added:','Очистить весь инвентарь?':'Clear the entire inventory?','Продать':'Sell','Продано за':'Sold for','Продать всё ·':'Sell all ·','Продать за':'Sell for','Продайте его за баланс':'Sell it for balance','Снять':'Withdraw','Зачислено на баланс':'Credited to balance','зачислено на баланс':'credited to balance','TON на баланс':'TON to balance','на баланс':'to balance',
+'Выиграйте их в кейсах и нажмите «Забрать»':'Win them in cases and press “Collect”','Пока пусто. После открытия кейса нажмите «Забрать».':'Nothing here yet. After opening a case, press “Collect”.','Если выбранного предмета нет в открываемом кейсе, выпадет обычный случайный.':'If the selected item is not in the case being opened, a normal random one drops.',
+', чтобы быстро продать их за баланс.':', to quickly sell them for balance.','шт ·':'pcs ·',
+/* --- пополнение / бот --- */
+'Пополнение баланса':'Top up balance','Пополнить':'Top up','Пополнить подарками':'Top up with gifts','Открыть бота':'Open bot','Откройте бота кнопкой ниже':'Open the bot with the button below','Отправьте ему подарок':'Send it a gift','Отправьте подарки нашему боту, и они появятся в вашем рюкзаке':'Send gifts to our bot and they will appear in your backpack','Подарок появится в рюкзаке':'The gift will appear in your backpack','После отправки подарков:':'After sending gifts:','Нужна помощь? Напишите':'Need help? Write to','Открыть @':'Open @',
+/* --- профиль --- */
+'Первый заход:':'First visit:','· копировать':'· copy','копировать':'copy','ID скопирован':'ID copied','Моя статистика':'My statistics','Лучший выигрыш':'Best win','Оборот':'Turnover','Игр сыграно':'Games played','Любимая игра':'Favorite game','раундов':'rounds',
+'Промокод':'Promo code','Введите промокод':'Enter promo code','Активировать':'Activate','Активирован:':'Activated:','Промокод активирован':'Promo code activated','Промокод не найден':'Promo code not found','Этот промокод уже активирован':'This promo code is already activated','Топ-50 по общему обороту':'Top 50 by total turnover','Рейтинг игроков пока недоступен':'Player ranking is not available yet','Не удалось загрузить рейтинг':'Failed to load the ranking','Язык':'Language',
+/* --- админ-панель --- */
+'Админ-панель':'Admin panel','Тесты':'Tests','Настройки':'Settings','Статистика':'Statistics','Промокоды':'Promo codes','Опасная зона':'Danger zone','Всегда выигрыш':'Always win','Всегда проигрыш':'Always lose','Выключить все режимы':'Turn off all modes',
+'Данные игрока сброшены':'Player data reset','Настройки сброшены':'Settings reset','Промокоды сброшены':'Promo codes reset','Статистика обновлена':'Statistics updated','Лимиты сохранены':'Limits saved','Мины: сохранено':'Mines: saved','Колесо: сохранено':'Wheel: saved','»: сохранено':'”: saved','Сбросить статистику?':'Reset statistics?','Сбросить все настройки игр?':'Reset all game settings?',
+'Удалить статистику, инвентарь, ID и дату первого захода?':'Delete statistics, inventory, ID and first-visit date?','Сбросит статистику, инвентарь, ID и дату первого захода на этом устройстве.':'Resets statistics, inventory, ID and first-visit date on this device.','Сбросить все данные игрока':'Reset all player data','Сбросить настройки игр к стандартным':'Reset game settings to default','Сбросить активированные':'Reset activated','Активировано на этом устройстве:':'Activated on this device:','Обнулить':'Zero out','＋ Выдать':'＋ Give','− Списать':'− Deduct','Игры':'Games',
+'Макс. ставка (пусто = без лимита)':'Max bet (empty = no limit)','Мин. ставка (пусто = 0,1)':'Min bet (empty = 0.1)','Лимит действует для ставок TON в Минах, Ракетке, Апгрейде, Арене и Plinko.':'The limit applies to TON bets in Mines, Rocket, Upgrade, Arena and Plinko.','Сохранять баланс':'Keep balance','Между запусками приложения (на этом устройстве)':'Between app launches (on this device)',
+'Plinko — множители':'Plinko — multipliers','11 слотов слева направо (симметрично меняйте оба края). Шансы попадания не меняются — только выплаты.':'11 slots from left to right (change both edges symmetrically). Hit chances do not change — only payouts.','Показывать точку краша в раунде':'Show crash point in round','Коэф. выплаты (по умолч. 0.97)':'Payout coef. (default 0.97)','Сглаживание (по умолч. 0.7)':'Smoothing (default 0.7)',
+'Множитель = 1 + (P·коэф − 1)·сглаживание, где P — произведение шансов. Больше коэф./сглаживание → щедрее.':'Multiplier = 1 + (P·coef − 1)·smoothing, where P is the product of the odds. Higher coef./smoothing → more generous.','Множители ≥ 0':'Multipliers ≥ 0','Шансы 0…1, сумма ≤ 1 (сейчас':'Chances 0…1, sum ≤ 1 (now','Шансы — доли от 0 до 1; остаток — чёрный сектор (проигрыш). Сумма шансов не должна превышать 1.':'Chances are fractions from 0 to 1; the remainder is the black sector (loss). The sum of chances must not exceed 1.',
+'Веса ≥ 0, сумма':'Weights ≥ 0, sum','Это веса (не проценты): шанс = вес / сумма весов.':'These are weights (not percents): chance = weight / sum of weights.','Тестовые режимы живут только в памяти и сбрасываются при перезапуске. Пока любой режим включён, кнопка ADMIN подсвечена красным.':'Test modes live in memory only and reset on restart. While any mode is on, the ADMIN button is highlighted red.',
+'от случайных':'from random','По играм:':'By game:','🎡 Колесо — следующий сектор':'🎡 Wheel — next sector','🎡 следующий сектор:':'🎡 next sector:','🎯 Plinko — слот (1…11 слева направо)':'🎯 Plinko — slot (1…11 left to right)','🎯 следующий слот:':'🎯 next slot:','💣 Мины':'💣 Mines','📦 Кейсы — выпадающий предмет':'📦 Cases — dropped item','🚀 Ракетка':'🚀 Rocket','🚀 краш: ×':'🚀 crash: ×','🛡️ Апгрейд':'🛡️ Upgrade','⚽ Арена':'⚽ Arena',
+/* --- названия подарков --- */
+'Бабочка':'Butterfly','Большое кольцо':'Big Ring','Букет цветов':'Flower Bouquet','Вечная роза':'Eternal Rose','Волшебная лампа':'Magic Lamp','Гриб':'Mushroom','Глаз':'Eye','Губы вампира':'Vampire Lips','Дайсон':'Dyson','Денежный котел':'Money Cauldron','Желешка':'Jelly','Заяц в корзине':'Hare in a Basket','Зевс':'Zeus','Зелье':'Potion','Змейка в коробке':'Snake in a Box','Инь-янь':'Yin-Yang','Календарь':'Calendar','Кекс':'Cupcake','Кирпич':'Brick','Клоунская шляпа':'Clown Hat','Клубника':'Strawberry','Кнопка':'Button','Колокольчик':'Bell','Кольцо':'Ring','Конфета-трость':'Candy Cane','Котелок':'Bowler Hat','Кристаллы':'Crystals','Кружка':'Mug','Кукла вуду':'Voodoo Doll','Лазерный меч':'Laser Sword','Лапша':'Noodles','Леденец':'Lollipop','Ледяной орёл':'Ice Eagle','Лягушка':'Frog','Маска':'Mask','Маффин':'Muffin','Машина':'Car','Медаль':'Medal','Метла':'Broom','Мишка':'Teddy','Новогодний шар':'Christmas Ball','Носок':'Sock','Обезьяна':'Monkey','Пакетик':'Packet','Печенье':'Cookie','Плавательная доска':'Kickboard','Пломбир':'Ice Cream','Радужный леденец':'Rainbow Lollipop','Розовый медведь':'Pink Bear','Роза':'Rose','Рука':'Hand','Сакура':'Sakura','Свеча-сердце':'Heart Candle','Сердце в паутине':'Heart in Web','Сердце с бантом':'Heart with Bow','Сердце-кулон':'Heart Locket','Сигара':'Cigar','Сигара Снупа':'Snoop Cigar','Снуп-Дог':'Snoop Dogg','Соска':'Pacifier','Статуя свободы':'Statue of Liberty','Тамагочи':'Tamagotchi','Тетрадь':'Notebook','Торт':'Cake','Тыква':'Pumpkin','Факел':'Torch','Фламинго':'Flamingo','Цилиндр':'Top Hat','Череп':'Skull','Шар с черепом':'Skull Ball','Шкатулка':'Jewelry Box','Шлем':'Helmet','Эскимо':'Ice Pop','Яд':'Poison'
+};
+var keys=Object.keys(D).map(function(k){return k.replace(/\u00a0/g,' ')}).sort(function(a,b){return b.length-a.length});
+var map={};Object.keys(D).forEach(function(k){map[k.replace(/\u00a0/g,' ')]=D[k]});
+var CY='А-Яа-яЁё';
+function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
+var re=new RegExp(keys.map(function(k){return (/^[А-Яа-яЁёA-Za-z]/.test(k)?'(?<![А-Яа-яЁё])':'')+esc(k)+(/[А-Яа-яЁё]$/.test(k)?'(?![А-Яа-яЁё])':'')}).join('|'),'g');
+var LANG='ru';try{LANG=localStorage.getItem('lang')==='en'?'en':'ru'}catch(e){}
+/* T(): перевод строки на текущий язык (для canvas, диалогов и т.п.) */
+function T(s){if(LANG!=='en'||s==null)return s;s=String(s);if(!/[А-Яа-яЁё]|\d,\d/.test(s))return s;
+ return s.replace(/\u00a0/g,' ').replace(re,function(m){return map[m]!=null?map[m]:m}).replace(/(\d),(\d)/g,'$1.$2').replace(/(\d) с(?![А-Яа-яЁё])/g,'$1 s').replace(/^,(\d+)$/,'.$1')}
+window.T=T;window.getLang=function(){return LANG};
+var TEXT=new WeakMap(),ATTR=['placeholder','aria-label','title','alt'];
+function doText(n){var r=TEXT.get(n),v=n.data;if(r&&v===r.t)return;
+ var t=T(v);if(t!==v){TEXT.set(n,{o:v,t:t});n.data=t}else if(r)TEXT.delete(n)}
+function doEl(e){for(var i=0;i<ATTR.length;i++){var a=ATTR[i];if(!e.hasAttribute||!e.hasAttribute(a))continue;var v=e.getAttribute(a),k='_i'+a,r=e[k];if(r&&v===r.t)continue;var t=T(v);if(t!==v){e[k]={o:v,t:t};e.setAttribute(a,t)}else if(r)e[k]=null}}
+function walk(root){if(!root)return;if(root.nodeType===3){doText(root);return}if(root.nodeType!==1&&root.nodeType!==9&&root.nodeType!==11)return;
+ if(root.nodeType===1){var tg=root.tagName;if(tg==='SCRIPT'||tg==='STYLE')return;doEl(root)}
+ var w=document.createTreeWalker(root,5,{acceptNode:function(n){if(n.nodeType===1&&(n.tagName==='SCRIPT'||n.tagName==='STYLE'))return 2;return 1}}),n;
+ while((n=w.nextNode())){if(n.nodeType===3){if(n.parentNode&&(n.parentNode.tagName==='SCRIPT'||n.parentNode.tagName==='STYLE'))continue;doText(n)}else doEl(n)}}
+function unwalk(){var w=document.createTreeWalker(document,5),n;while((n=w.nextNode())){if(n.nodeType===3){var r=TEXT.get(n);if(r&&n.data===r.t)n.data=r.o;TEXT.delete(n)}else{for(var i=0;i<ATTR.length;i++){var a=ATTR[i],r2=n['_i'+a];if(r2&&n.getAttribute(a)===r2.t)n.setAttribute(a,r2.o);n['_i'+a]=null}}}
+ document.title='Демо-игры'}
+var obs=new MutationObserver(function(ms){if(LANG!=='en')return;for(var i=0;i<ms.length;i++){var m=ms[i];
+ if(m.type==='characterData')doText(m.target);
+ else if(m.type==='attributes')doEl(m.target);
+ else for(var j=0;j<m.addedNodes.length;j++)walk(m.addedNodes[j])}});
+function start(){obs.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATTR});
+ if(LANG==='en')apply()}
+function apply(){document.documentElement.lang='en';walk(document);document.title=T('Демо-игры')}
+window.setLang=function(l){l=l==='en'?'en':'ru';if(l===LANG)return;LANG=l;try{localStorage.setItem('lang',l)}catch(e){}
+ if(l==='en')apply();else{document.documentElement.lang='ru';unwalk()}
+ /* перерисовать текущий экран, чтобы даты/числа и динамика пересобрались на новом языке */
+ try{if(typeof go==='function'&&typeof cur!=='undefined')go(cur)}catch(e){}};
+window.langHtml=function(){var en=LANG==='en',ck='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2ee59d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg>';
+ return '<div class="lng" id="lng"><button class="lngp" onclick="lngToggle(event)" aria-label="Language" aria-haspopup="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19"/></svg><b>'+(en?'EN':'RU')+'</b></button>'
+ +'<div class="lngm" role="menu"><div class="lngt">'+(en?'Language':'Язык')+'</div>'
+ +'<button class="lngo'+(en?' on':'')+'" onclick="setLang(\'en\')"><span>English</span>'+(en?ck:'')+'</button>'
+ +'<button class="lngo'+(en?'':' on')+'" onclick="setLang(\'ru\')"><span>Русский</span>'+(en?'':ck)+'</button></div></div>'};
+window.lngToggle=function(e){e.stopPropagation();var m=document.getElementById('lng');if(m)m.classList.toggle('open')};
+document.addEventListener('click',function(e){var m=document.getElementById('lng');if(m&&m.classList.contains('open')&&!m.contains(e.target))m.classList.remove('open')});
+/* системные диалоги (confirm / Telegram) */
+try{var _c=window.confirm;window.confirm=function(t){return _c.call(window,T(t))}}catch(e){}
+try{var W=window.Telegram&&Telegram.WebApp;if(W){['showConfirm','showAlert'].forEach(function(k){if(W[k]){var f=W[k];W[k]=function(t){arguments[0]=T(t);return f.apply(W,arguments)}}})}}catch(e){}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
+<style>
+.lv{position:relative}.lvt{position:absolute;top:9px;right:10px;width:30px;height:30px;border-radius:50%;border:1px solid #ffffff2b;background:#ffffff1a;color:#c9cbe0;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}.lvt svg{transition:transform .25s}.lv.open .lvt svg{transform:rotate(180deg)}.lvt:active{transform:scale(.92)}
+.lvl{display:none;margin-top:10px;padding-top:6px;border-top:1px solid #ffffff14}.lv.open .lvl{display:block}
+.lvr{display:flex;align-items:center;gap:10px;padding:7px 0}.lvr.fut{opacity:.55}.lvg{flex:none;width:30px;display:flex;justify-content:center;filter:drop-shadow(0 1px 4px color-mix(in srgb,var(--c) 40%,transparent))}
+.lvrn{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}.lvrn b{font-size:15px;font-weight:800;color:var(--c)}.lvrn small{color:var(--mut);font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:4px}
+.lvr em{font-style:normal;font-size:11px;font-weight:800;padding:3px 9px;border-radius:10px;background:color-mix(in srgb,var(--c) 25%,transparent);color:var(--c)}
+.lv{margin-bottom:12px;padding:9px 14px 10px;border-radius:20px;background:linear-gradient(180deg,#1a2041d0,#10142dd0);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);box-shadow:0 0 18px color-mix(in srgb,var(--c) 18%,transparent)}
+.lvh{display:flex;align-items:center;gap:12px}
+.lvb{flex:none;width:38px;height:35px;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 2px 6px color-mix(in srgb,var(--c) 45%,transparent))}.lvb svg{display:block}
+.lvs{color:var(--mut);font-size:12px;font-weight:700}.lvn{display:block;font-size:18px;font-weight:900;color:var(--c)}
+.lvbar{margin:7px 0 6px;height:6px;border-radius:4px;background:#ffffff14;overflow:hidden}.lvbar u{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,color-mix(in srgb,var(--c) 60%,#000),var(--c));transition:width .4s}
+.lvf{display:flex;justify-content:space-between;gap:8px;color:var(--mut);font-size:13px;font-weight:700}.lvf span{display:inline-flex;align-items:center;gap:4px}
+.lng{position:absolute;top:10px;right:10px;z-index:30}
+.lngp{display:flex;align-items:center;gap:6px;height:30px;padding:0 11px;border-radius:15px;border:0;background:#ffffff1f;color:#c9cbe0;font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.lngp b{font-size:13px;font-weight:800;letter-spacing:.5px}
+.lngp:active{transform:scale(.96)}
+.lngm{display:none;position:absolute;top:calc(100% + 6px);right:0;width:170px;padding:6px;border-radius:16px;background:linear-gradient(135deg,#4a4766f2,#3a3858f2);border:1px solid #ffffff2b;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 14px 40px #000a}
+.lng.open .lngm{display:block}
+.lngt{padding:7px 10px 6px;font-size:14px;font-weight:800;color:#fff}
+.lngo{display:flex;align-items:center;justify-content:space-between;width:100%;padding:9px 10px;border:0;border-radius:11px;background:transparent;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer;text-align:left}
+.lngo.on{background:#ffffff1f}
+</style>
 <script>
 document.addEventListener('contextmenu',e=>e.preventDefault());document.addEventListener('dragstart',e=>e.preventDefault());
 let bal=1000;const $=id=>document.getElementById(id);
@@ -356,7 +518,7 @@ function leaveSettle(){
  try{if(cur==='arena'&&A&&A.my&&A.phase!=='res'){const my=A.my;A.my=null;if(A.players.length<2){setBal(bal+my.bet)}else{const rest=(A.bots||[]).reduce((q,b)=>q+b.bet,0);let pot=A.players.reduce((q,p)=>q+p.bet,0)+rest;if(pot<=my.bet)pot+=[20,50,100][Math.floor(Math.random()*3)];
   const win=A.win?A.win===my:Math.random()<my.bet/pot,pay=win?pot*.95:0;stat('arena',my.bet,pay);if(win)leavePay(pay,my.bet)}}}catch(e){}
 }
-function go(t){if(typeof wLeave==='function')wLeave();leaveSettle();if(typeof PL!=='undefined'&&PL.balls&&PL.balls.length){{PL.balls.forEach(b=>{const pay=Math.round(b.bet*b.mult*100)/100;stat('plinko',b.bet,pay);setBal(bal+pay)});PL.balls=[]}}if(R.cd){R.cd=false;R.id++;R.fin=null;setBal(bal+R.bet)}cur=t;document.body.className=((t=='home'||t=='profile'||t=='cases'||t=='top')?'':'g')+((t=='rocket'||t=='wheel')?' rk':'')+(t=='wheel'?' wh':'');if(timer){cancelAnimationFrame(timer);timer=null}
+function go(t){document.querySelectorAll('#bbm').forEach(e=>e.remove());if(typeof wLeave==='function')wLeave();leaveSettle();if(typeof PL!=='undefined'&&PL.balls&&PL.balls.length){{PL.balls.forEach(b=>{const pay=Math.round(b.bet*b.mult*100)/100;stat('plinko',b.bet,pay);setBal(bal+pay)});PL.balls=[]}}if(R.cd){R.cd=false;R.id++;R.fin=null;setBal(bal+R.bet)}cur=t;document.body.className=((t=='home'||t=='profile'||t=='cases'||t=='top')?'':'g')+((t=='rocket'||t=='wheel')?' rk':'')+(t=='wheel'?' wh':'');if(timer){cancelAnimationFrame(timer);timer=null}
  $('nav').innerHTML=tabs.map(([k,n])=>`<button class="${(k==t||(k=='home'&&t!='profile'&&t!='cases'&&t!='top'))?'on':''}" onclick="go('${k}')">${n}</button>`).join('');
  ({home,mines,rocket,up,profile,cases,top:lbView,arena,plinko,wheel})[t]();}
 const AC=['#7c74ff','#2ee59d','#ff4d8d','#38bdf8','#ffb020','#ff7a4a','#c06bff','#a3e635'],AN=['Макс','Лёва','Аня','Дима','Катя','Иван','Соня','Рома','Глеб','Вика'];
@@ -378,13 +540,13 @@ function rpt(P){const T=[],w=[];let s=0;for(let i=1;i<P.length-1;i++){const t=[P
  return[t[0][0]+u*(t[1][0]-t[0][0])+v*(t[2][0]-t[0][0]),t[0][1]+u*(t[1][1]-t[0][1])+v*(t[2][1]-t[0][1])]}
 let A={};
 function arena(){
- $('view').innerHTML='<style>#ai b{color:#fff}</style><div class="row" style="justify-content:space-between;align-items:center;margin:0 0 6px"><b id="ap" style="font-size:24px"></b><b id="at" style="color:var(--mut);font-size:14px"></b></div><canvas id="ac" style="width:100%;border-radius:16px;display:block;background:#0c0f2a;height:clamp(120px,calc(100dvh - 570px),380px)"></canvas><div class="msg" id="msg"></div>'+betBox()+'<div class="row tonly" style="flex-wrap:nowrap">'+[10,100,500,1000].map(n=>`<button class="chip" style="flex:1;padding:7px 0" onclick="$(\'bet\').value=${n}">${n}<i class="ton"></i></button>`).join('')+'</div><div id="ai" style="display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin:2px 0 8px"></div><button class="btn" id="ab" onclick="aBet()">Поставить</button></div><div class="rbp" id="abp"></div>';
+ $('view').innerHTML='<style>#ai b{color:#fff}</style><div class="row" style="justify-content:space-between;align-items:center;margin:0 0 6px"><b id="ap" style="font-size:24px"></b><b id="at" style="color:var(--mut);font-size:14px"></b></div><canvas id="ac" style="width:100%;border-radius:16px;display:block;background:#0c0f2a;height:clamp(120px,calc(100dvh - 570px),380px)"></canvas><div class="msg" id="msg"></div>'+betBox(1)+'<div id="ai" style="display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin:2px 0 8px"></div><button class="btn" id="ab" onclick="aBet()">Сделать ставку</button></div><div class="rbp" id="abp"></div>';
  const cv=$('ac');cv.width=cv.clientWidth*2;cv.height=cv.clientHeight*2;A={cv,g:cv.getContext('2d'),W:cv.width,H:cv.height,r:12};
  aNew(performance.now());
  (function f(now){aTick(now);timer=requestAnimationFrame(f)})(performance.now());}
 function aNew(now){A.phase='bet';A.t0=now;A.players=[];A.my=null;A.win=null;A.polys=null;A.seed=Math.floor(Math.random()*1e9);
  A.bots=[];
- const b=$('ab');b.disabled=false;b.textContent='Поставить';msg('');$('at').textContent='● Приём ставок';rList()}
+ const b=$('ab');b.disabled=false;b.textContent='Сделать ставку';msg('');$('at').textContent='● Приём ставок';rList()}
 function aLay(){const Wt=A.W-2*A.r,Ht=A.H-2*A.r,out=new Map();
  split([[0,0],[Wt,0],[Wt,Ht],[0,Ht]],A.players,mb(A.seed),out);A.polys=A.players.map(p=>out.get(p))}
 function rList(){const P=A.players,pot=P.reduce((s,p)=>s+p.bet,0);$('ap').innerHTML=fmt(pot);if(P.length)aLay();else A.polys=[];aBl()}
@@ -420,7 +582,7 @@ function aDraw(now){const g=A.g,W=A.W,H=A.H,r=A.r,Wt=W-2*r,Ht=H-2*r,P=A.players,
   if(p.me||(p===A.win&&A.phase=='res')){g.save();g.shadowColor=p.color;g.shadowBlur=22;g.lineWidth=4;g.strokeStyle='#fff';g.stroke();g.restore()}
   if(!d&&ar>.02){const[cx,cy]=cen(poly),big=ar>.05;g.textAlign='center';
    g.beginPath();g.arc(cx,cy-(big?14:0),big?22:16,0,7);g.fillStyle='rgba(10,12,30,.55)';g.fill();g.lineWidth=3;g.strokeStyle='rgba(255,255,255,.7)';g.stroke();
-   g.fillStyle='#fff';g.font='bold '+(big?24:18)+'px sans-serif';g.fillText(p.name[0],cx,cy-(big?14:0)+(big?8:6));
+   g.fillStyle='#fff';g.font='bold '+(big?24:18)+'px sans-serif';g.fillText(T(p.name)[0],cx,cy-(big?14:0)+(big?8:6));
    if(big){const t=p.bet+'    · '+(p.bet/pot*100).toFixed(1).replace('.',',')+' %';g.font='bold 18px sans-serif';const w=g.measureText(t).width+20;
     g.fillStyle='rgba(10,12,30,.6)';g.beginPath();g.roundRect?g.roundRect(cx-w/2,cy+22,w,28,14):g.rect(cx-w/2,cy+22,w,28);g.fill();g.fillStyle='#fff';g.fillText(t,cx,cy+42);if(TONIMG.complete){const bw=g.measureText(p.bet+'').width;g.drawImage(TONIMG,cx-w/2+10+bw+4,cy+27,18,18)}}}});
  g.restore();
@@ -581,7 +743,7 @@ function caseOpen(id){const k=CASES[id];if(!k)return;
  `<div class="csec">Содержимое · ${k.items.length}</div><div class="nfts">${list}</div>`;
  ocBuild();ocUi()}
 let ST={n:0,turn:0,w:0,best:0,bg:'',g:{}};try{const x=JSON.parse(localStorage.getItem('stats')||'null');if(x&&x.g)ST=x}catch(e){}
-function stat(g,bet,pay){const r=v=>Math.round(v*1000)/1000;ST.n++;ST.turn=r(ST.turn+bet);ST.g[g]=(ST.g[g]||0)+1;if(pay>bet){ST.w++;if(pay>ST.best){ST.best=r(pay);ST.bg=g}}try{localStorage.setItem('stats',JSON.stringify(ST))}catch(e){}}
+function stat(g,bet,pay){const r=v=>Math.round(v*1000)/1000;const _l=lvOf(ST.turn);ST.n++;ST.turn=r(ST.turn+bet);{const _n=lvOf(ST.turn);if(_n>_l)setTimeout(()=>toast('Новый уровень: '+LVL[_n].n),600)}ST.g[g]=(ST.g[g]||0)+1;if(pay>bet){ST.w++;if(pay>ST.best){ST.best=r(pay);ST.bg=g}}try{localStorage.setItem('stats',JSON.stringify(ST))}catch(e){}}
 const GN={mines:'Мины',rocket:'Ракетка',up:'Апгрейд',arena:'Арена',plinko:'Plinko',wheel:'Колесо',cases:'Кейсы'};
 function stHtml(){const n=ST.n,g=ST.g,fav=Object.keys(g).sort((a,b)=>g[b]-g[a])[0],pc=v=>(n?Math.round(v/n*100):0)+' %';
  const ic=k=>`<i class="sti" style="background-image:url(${k=='cases'?CIMG.eco:(IMG[k]||'')})"></i>`;
@@ -595,8 +757,8 @@ const DEFAV='data:image/webp;base64,UklGRsIWAABXRUJQVlA4ILYWAACQUACdASqgAKAAPj0a
 function pfMe(){const u=(window.Telegram&&Telegram.WebApp&&Telegram.WebApp.initDataUnsafe&&Telegram.WebApp.initDataUnsafe.user)||null,id=u&&u.id?String(u.id):pfId();
  const nm=u?(u.username?'@'+u.username:[u.first_name,u.last_name].filter(Boolean).join(' ')):'';return{id,name:nm||'Игрок '+id.slice(-4),photo:(u&&u.photo_url)||''}}
 const pfEsc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function pfHtml(){const m=pfMe(),d=new Date(FIRST).toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'});
- return `<div class="pf"><div class="pfa"><img src="${m.photo?pfEsc(m.photo):DEFAV}" alt="" onerror="this.onerror=null;this.src=DEFAV"></div><div class="pfi"><b class="pfn">${pfEsc(m.name)}</b><div class="pfm" onclick="pfCopy()">ID: <b>${pfEsc(m.id)}</b> · копировать</div><div class="pfd">Первый заход: ${pfEsc(d)}</div></div></div>`}
+function pfHtml(){const m=pfMe(),d=new Date(FIRST).toLocaleDateString(getLang()==='en'?'en-US':'ru-RU',{day:'numeric',month:'long',year:'numeric'});
+ return `<div class="pf"><div class="pfa"><img src="${m.photo?pfEsc(m.photo):DEFAV}" alt="" onerror="this.onerror=null;this.src=DEFAV"></div><div class="pfi"><b class="pfn">${pfEsc(m.name)}</b><div class="pfm" onclick="pfCopy()">ID: <b>${pfEsc(m.id)}</b> · копировать</div><div class="pfd">Первый заход: ${pfEsc(d)}</div></div>${langHtml()}</div>`}
 function pfCopy(){try{navigator.clipboard.writeText(pfMe().id);toast('ID скопирован')}catch(e){}}
 setTimeout(()=>{const m=pfMe(),a=document.querySelector('.ava');if(a)a.innerHTML='<img src="'+(m.photo?pfEsc(m.photo):DEFAV)+'" alt="" onerror="this.onerror=null;this.src=DEFAV">'},0);
 /* ПРОМОКОДЫ. Формат: 'КОД':{bal:сумма TON, gift:'название подарка'}. Каждый код можно активировать один раз на устройстве.
@@ -614,7 +776,16 @@ function promoUse(){const el=$('promo');if(!el)return;const code=el.value.trim()
  PR.push(code);try{localStorage.setItem('promos',JSON.stringify(PR))}catch(e){}
  if(p.gift){profile();promoMsg('Активирован: '+parts.join(', '),'ok')}else{el.value='';promoMsg('Активирован: '+parts.join(', '),'ok')}
  toast('Промокод активирован')}
-function profile(){$('view').innerHTML=pfHtml()+promoHtml()+invHtml()+stHtml()}
+const LVL=[{n:'Обычный',min:0,c:'#8a8fa8'},{n:'Редкий',min:1000,c:'#3aa0ff'},{n:'Эпический',min:3000,c:'#b06bff'},{n:'Мифический',min:5000,c:'#ff4d8d'},{n:'Легендарный',min:10000,c:'#ffb020'}];
+function lvOf(t){let i=0;for(let k=0;k<LVL.length;k++)if(t>=LVL[k].min)i=k;return i}
+let LVO=false;
+function lvGem(w,h){return `<svg viewBox="0 0 64 58" width="${w}" height="${h}" aria-hidden="true"><path d="M12 4H52L63 19L32 56L1 19Z" fill="var(--c)"/><path d="M20 4H44L38 19H26Z" fill="#fff" fill-opacity=".38"/><path d="M12 4H20L26 19H1Z" fill="#fff" fill-opacity=".16"/><path d="M52 4H44L38 19H63Z" fill="#000" fill-opacity=".16"/><path d="M1 19H26L32 56Z" fill="#fff" fill-opacity=".08"/><path d="M26 19H38L32 56Z" fill="#fff" fill-opacity=".3"/><path d="M38 19H63L32 56Z" fill="#000" fill-opacity=".28"/><path d="M12 4H52L63 19L32 56L1 19ZM1 19H63M20 4L26 19L32 56L38 19L44 4M26 19H38" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1" stroke-linejoin="round"/><path d="M54 2v8M50 6h8" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".9"/></svg>`}
+function lvToggle(b){const e=b.closest('.lv');LVO=!LVO;e.classList.toggle('open',LVO);b.setAttribute('aria-expanded',LVO)}
+function lvHtml(){const t=ST.turn||0,i=lvOf(t),L=LVL[i],N=LVL[i+1],pr=N?Math.min(100,Math.max(0,(t-L.min)/(N.min-L.min)*100)):100;
+ const ck='<svg class="lvk" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2ee59d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg>';
+ const rows=LVL.map((v,k)=>{const n=LVL[k+1],rg=fmtN(v.min)+(n?' – '+fmtN(n.min-1):'+');return `<div class="lvr${k==i?' cur':''}${k>i?' fut':''}" style="--c:${v.c}"><span class="lvg">${lvGem(26,24)}</span><div class="lvrn"><b>${v.n}</b><small>${rg}<i class="ton"></i></small></div>${k<i?ck:k==i?'<em>Текущий</em>':''}</div>`}).join('');
+ return `<div class="lv${LVO?' open':''}" style="--c:${L.c}"><button class="lvt" onclick="lvToggle(this)" aria-label="VIP-статус" aria-expanded="${LVO}"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M4 8h16l-8 10z"/></svg></button><div class="lvh"><i class="lvb">${lvGem(38,35)}</i><div class="lvi"><div class="lvs">VIP-статус</div><b class="lvn">${L.n}</b></div></div><div class="lvbar"><u style="width:${pr.toFixed(1)}%"></u></div><div class="lvf"><span>${fmt(t)}</span><span>${N?N.n+' · '+fmt(N.min):'Максимальный уровень'}</span></div><div class="lvl">${rows}</div></div>`}
+function profile(){$('view').innerHTML=pfHtml()+lvHtml()+promoHtml()+invHtml()+stHtml()}
 /* ЛИДЕРБОРД. Данные игроков приходят с сервера: укажите адрес в LB_URL (GET → JSON-массив [{name, turn, photo?}], любой порядок) либо вызовите lbSet(список) сами. Пока сервера нет, в списке только вы. */
 const LB_URL='';let LB=[],LBS=LB_URL?'load':'none';
 function lbSet(list){LB=(Array.isArray(list)?list:[]).filter(x=>x&&x.name!=null&&isFinite(+x.turn)).map(x=>({name:String(x.name),turn:+x.turn,photo:x.photo||'',me:false}));LBS='ok';if(cur==='top')lbView()}
@@ -632,18 +803,35 @@ function lbView(){const m=pfMe(),me={name:m.name,photo:m.photo,turn:ST.turn||0,m
  $('view').innerHTML=h}
 let lbTried=false;function lbFetchOnce(){if(lbTried)return;lbTried=true;lbFetch()}
 
-let BM='ton',BN=null,BT='50';
-function betBox(){setTimeout(bxRender,0);return `<div class="panel"><div class="bxt"><button class="chip" id="bxm1" onclick="bxMode('ton')">TON</button><button class="chip" id="bxm2" onclick="bxMode('nft')">NFT подарки</button></div><label class="bxl">Ставка</label><div class="row bxr"><input id="bet" type="number" value="${Math.max(0,rb2(bal<.5?bal:bal*.75))}" min="0.1" step="0.1" inputmode="decimal"><button class="chip tonly" onclick="bt(.5)">½</button><button class="chip tonly" onclick="bt(2)">×2</button><button class="chip tonly" onclick="$('bet').value=Math.max(0,rb2(bal))">Макс</button></div><div class="bxp" id="bxp"></div>`}
+let BM='ton',BN=null,BT='50',BBLAST='',BBP=null,BBOK=false;
+function betBox(p){document.querySelectorAll('#bbm').forEach(e=>e.remove());
+ const pre=p?`<div class="bbch bxr tonly">${[10,100,500,1000].map(n=>`<button class="chip" onclick="$('bet').value=${n};bbSync()">${n}</button>`).join('')}</div>`:'';
+ document.body.insertAdjacentHTML('beforeend',`<div class="bbm" id="bbm" onclick="if(event.target===this)bbClose()"><div class="bbc"><div class="bbh"><b>Сделать ставку</b><button class="bbx" onclick="bbClose()" aria-label="Закрыть">✕</button></div><div class="bxt"><button class="chip" id="bxm1" onclick="bxMode('ton')">TON</button><button class="chip" id="bxm2" onclick="bxMode('nft')">NFT подарки</button></div><div class="bbcard tonly"><div class="bbrow"><span>Доступный баланс</span><b id="bbbal"></b></div><label class="bbl" for="bet">Сумма ставки</label><div class="bbin bxr"><input id="bet" type="number" value="${BBLAST||Math.max(0,rb2(bal<.5?bal:bal*.75))}" min="0.1" step="0.1" inputmode="decimal" placeholder="Сумма в TON" oninput="bbSync()"><i class="ton"></i></div><div class="bbch bxr"><button class="chip" onclick="bt(.5);bbSync()">½</button><button class="chip" onclick="bt(2);bbSync()">×2</button><button class="chip" onclick="$('bet').value=Math.max(0,rb2(bal));bbSync()">Макс</button></div>${pre}</div><div class="bxp" id="bxp"></div><div class="bbmsg" id="bbmsg"></div><button class="bbgo" id="bbgo" onclick="bbGo()" disabled>Поставить TON</button></div></div>`);
+ setTimeout(bxRender,0);
+ return `<div class="panel">`}
+function bbOpen(){const m=$('bbm');if(!m)return;m.classList.add('on');bbSync()}
+function bbHide(){const m=$('bbm');if(m)m.classList.remove('on')}
+function bbClose(){BBP=null;bbHide();bxAfter()}
+function bbGo(){const g=$('bbgo');if(!g||g.disabled)return;const p=BBP;BBP=null;if(BM!='nft'&&$('bet'))BBLAST=$('bet').value;bbHide();bxAfter();
+ if(p){BBOK=true;try{window[p.n].apply(null,p.a)}finally{BBOK=false}}}
+function bbSync(){const bet=$('bet'),g=$('bbgo');if(!bet||!g)return;
+ const bb=$('bbbal');if(bb)bb.innerHTML=fmtN(bal)+'<i class="ton"></i>';
+ let ok,t='',lab;
+ if(BM=='nft'){const n=BN&&INV.includes(BN)?BN:null;ok=!!n;lab=n?'Поставить подарок · '+pf(NFTP[n]||0)+' TON':'Поставить подарок'}
+ else{const x=rb2(+bet.value)||0;ok=x>=.1&&x<=bal+1e-9;lab='Поставить TON';if(x>bal+1e-9)t='Недостаточно средств';else if(bet.value!==''&&x<.1)t='Минимальная ставка 0,1'}
+ g.disabled=!ok;g.textContent=lab;const m=$('bbmsg');if(m)m.textContent=t}
+function bbGuard(n,ask){const f=window[n];if(typeof f!=='function')return;window[n]=function(){if(BBOK){BBOK=false;return f.apply(this,arguments)}
+ if(ask.apply(this,arguments)){BBP={n,a:[].slice.call(arguments)};bbOpen();return}return f.apply(this,arguments)}}
 function bxMode(m){if(m==BM||plBusy())return;if(BM=='ton'&&$('bet'))BT=$('bet').value;BM=m;if(m=='ton'&&$('bet'))$('bet').value=BT;bxRender()}
 function bxSel(n){if(plBusy())return;BN=n;bxRender()}
 function bxAfter(){if($('utg'))uInfo()}
 function bxRender(){const bet=$('bet');if(!bet)return;const nft=BM=='nft';document.documentElement.classList.toggle('nftm',nft);
  const a=$('bxm1'),b=$('bxm2');if(a)a.classList.toggle('on',!nft);if(b)b.classList.toggle('on',nft);
- bet.readOnly=nft;const bx=$('bxp');if(!nft){if(bx)bx.innerHTML='';bxAfter();return}
+ bet.readOnly=nft;const bx=$('bxp');if(!nft){if(bx)bx.innerHTML='';bxAfter();bbSync();return}
  const cnt={};INV.forEach(n=>cnt[n]=(cnt[n]||0)+1);const names=Object.keys(cnt).sort((x,y)=>(NFTP[y]||0)-(NFTP[x]||0));
  if(!cnt[BN])BN=names[0]||null;
  bet.value=BN?(NFTP[BN]||0):0;
- if(bx)bx.innerHTML=names.length?names.map(n=>{const p=NFTP[n]||0,c=nftC(p);return `<button class="bxn${n==BN?' on':''}" style="--c:${c}" data-n="${n}" onclick="bxSel(this.dataset.n)"><span class="bxk" style="background:linear-gradient(135deg,${c}40,#2a2c42)"><img src="${itemImg(n)}" alt="" draggable="false">${cnt[n]>1?`<i class="bxc">×${cnt[n]}</i>`:''}</span><b>${pf(p)}</b></button>`}).join(''):'<div class="bxe">Нет NFT. Выиграй их в кейсах и нажми «Забрать».</div>';bxAfter()}
+ if(bx)bx.innerHTML=names.length?names.map(n=>{const p=NFTP[n]||0,c=nftC(p);return `<button class="bxn${n==BN?' on':''}" style="--c:${c}" data-n="${n}" onclick="bxSel(this.dataset.n)"><span class="bxk" style="background:linear-gradient(135deg,${c}40,#2a2c42)"><img src="${itemImg(n)}" alt="" draggable="false">${cnt[n]>1?`<i class="bxc">×${cnt[n]}</i>`:''}</span><b>${pf(p)}</b></button>`}).join(''):'<div class="bxe"><i class="bxei">🎁</i><b>Нет подарков</b><span>Выиграйте их в кейсах и нажмите «Забрать»</span><button class="bbk" onclick="bbClose();go(\'cases\')">Открыть кейсы</button></div>';bxAfter();bbSync()}
 const rb2=n=>Math.floor(n*100+1e-6)/100;
 function bt(k){if(plBusy())return;$('bet').value=Math.max(.1,rb2(($('bet').value||1)*k))}
 function getBet(){if(BM=='nft'){const k=BN==null?-1:INV.indexOf(BN);if(k<0){msg('Выбери NFT для ставки','lose');return 0}const p=NFTP[BN]||0;INV.splice(k,1);invSave();setBal(bal+p);bxRender();return p}
@@ -658,7 +846,7 @@ const GEM='<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAA
 const BOMB='<img src="data:image/webp;base64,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" style="width:80%;height:80%;object-fit:contain;pointer-events:none" alt="">';
 let M;
 function mines(){
- $('view').innerHTML='<h2>Мины</h2><div id="mx"></div><div id="mg"></div><div class="msg" id="msg"></div>'+betBox()+'<div class="mstep" id="mc"></div><button class="btn" id="mb" onclick="mAct()">Играть</button></div>';
+ $('view').innerHTML='<h2>Мины</h2><div id="mx"></div><div id="mg"></div><div class="msg" id="msg"></div>'+betBox()+'<div class="mstep" id="mc"></div><button class="btn" id="mb" onclick="mAct()">Сделать ставку</button></div>';
  M={on:false,n:3,open:0,mines:[],mult:1};drawM();
  $('mc').innerHTML='<button class="mstb" id="mm" onclick="mStep(-1)" aria-label="Меньше мин">−</button><div class="mstc"><span class="mbi">'+BOMB+'</span><b id="mn">3</b></div><button class="mstb" id="mp" onclick="mStep(1)" aria-label="Больше мин">+</button>';mCnt()}
 function mCnt(){const n=$('mn');if(!n)return;n.textContent=M.n;$('mm').disabled=M.on||M.n<=1;$('mp').disabled=M.on||M.n>=24}
@@ -676,7 +864,7 @@ function mAct(){
  if(!M.on){const sn=BM=='nft'?BN:null;const b=getBet();if(!b)return;setBal(bal-b);M.bet=b;M.sn=sn;M.on=true;M.opened=new Set();M.mult=1;M.hit=false;
   const s=new Set();while(s.size<M.n)s.add(Math.floor(Math.random()*25));M.mines=[...s];drawM();msg('Открывай ячейки');$('mb').innerHTML='Забрать '+fmt(b);$('mb').className='btn g';}
  else if(M.opened.size>0){const w=M.bet*M.mult;setBal(bal+w);stat('mines',M.bet,w);M.on=false;drawM(true);msg('Выигрыш '+fmt(w)+' (×'+M.mult.toFixed(2)+')','win');mEnd();const mm=M.mult,mb=M.bet,msn=M.sn;setTimeout(()=>mResult(true,{b:mb,w,m:mm,sn:msn}),450)}}
-function mEnd(){$('mb').textContent='Играть';$('mb').className='btn'}
+function mEnd(){$('mb').textContent='Сделать ставку';$('mb').className='btn'}
 function mClick(i){if(!M.on||M.opened.has(i))return;
  if(M.mines.includes(i)){M.on=false;stat('mines',M.bet,0);M.opened.delete(i);M.hit=true;drawM(true,[i,'boom']);const g=$('mg');g.classList.remove('shake');void g.offsetWidth;g.classList.add('shake');if(navigator.vibrate)navigator.vibrate(80);msg('Мина! Проигрыш','lose');mEnd();{const mb=M.bet,msn=M.sn;setTimeout(()=>mResult(false,{b:mb,sn:msn}),800)}return}
  M.opened.add(i);M.mult=multFor(M.opened.size,M.n);drawM(false,[i,'pop']);
@@ -684,7 +872,7 @@ function mClick(i){if(!M.on||M.opened.has(i))return;
  msg('×'+M.mult.toFixed(2));$('mb').innerHTML='Забрать '+fmt(M.bet*M.mult)}
 /* окно результата мин */
 function mResClose(){const o=document.getElementById('mrs');if(o)o.remove()}
-function mResult(win,o){if(!$('mg')&&!$('dg')&&!$('rm'))return;mResClose();
+function mResult(win,o){return;/* окно результата отключено: чтобы вернуть, удалите этот return */mResClose();
  if(!document.getElementById('mrs-css')){const st=document.createElement('style');st.id='mrs-css';st.textContent=`.mrs{position:fixed;inset:0;background:#000b;display:flex;align-items:center;justify-content:center;z-index:60;padding:16px;animation:ursf .2s}
  .mrc{position:relative;width:min(360px,100%);background:#0c101f;border:1.5px solid #272d4a;border-radius:30px;padding:22px 18px 18px;text-align:center;animation:ursp .28s cubic-bezier(.2,.9,.3,1.2)}
  .mrc.w{border-color:#2ee59d88;box-shadow:0 0 28px #2ee59d33}.mrc.l{box-shadow:0 0 26px #000a}
@@ -1004,7 +1192,7 @@ function up(){
  <text id="uw" x="120" y="156" text-anchor="middle" font-size="14" font-weight="800" fill="#2ee59d"></text>
  <g id="uptr" style="transform-origin:120px 120px;transition:transform 3.4s cubic-bezier(.12,.7,.1,1)"><path id="upp" d="M120 37 L125.5 25 L121.4 25 L121.4 5 L118.6 5 L118.6 25 L114.5 25 Z" fill="${UC[U.pc||'red']}" fill-opacity=".95" stroke="${UC[U.pc||'red']}" stroke-width=".8" stroke-linejoin="round" style="filter:${uGlow(UC[U.pc||'red'])}"/><path d="M120 37 L125.5 25 L121.4 25 L121.4 5 L118.6 5 L118.6 25 L114.5 25 Z" fill="none" stroke="#fff" stroke-width=".6" stroke-linejoin="round" opacity=".75"/></g>
  <g style="pointer-events:none;font-weight:700;font-size:7px;fill:#8f97c4;opacity:.5;text-anchor:middle"><text x="120" y="31.5">100</text><text x="120" y="215.5">0</text></g>
- <g id="usp"></g></svg></div><div id="utg"></div><div class="msg" id="msg"></div>`+betBox()+`<div class="ums" id="um"></div><button class="btn" id="ub" onclick="uGo()" style="background:linear-gradient(135deg,#7c74ff,#4f3df0);box-shadow:0 6px 20px #5a4bff66">Апгрейд</button></div>`;
+ <g id="usp"></g></svg></div><div id="utg"></div><div class="msg" id="msg"></div>`+betBox()+`<div class="ums" id="um"></div><button class="btn" id="ub" onclick="uGo()" style="background:linear-gradient(135deg,#7c74ff,#4f3df0);box-shadow:0 6px 20px #5a4bff66">Сделать ставку</button></div>`;
  uMulBtns();uArc();$('bet').oninput=uInfo;$('view').onclick=()=>setTimeout(uInfo,0)}
 const uPrice=n=>NFTP[n]||0;
 function uGifts(){const seen=new Set(),o=[];for(const it of [].concat(...Object.values(CASES).map(c=>c.items),EXTRA)){const n=it[0];if(seen.has(n)||n.startsWith('TON')||!canKeep(n)||!NFTP[n])continue;seen.add(n);o.push(n)}return o.sort((a,b)=>NFTP[a]-NFTP[b])}
@@ -1080,7 +1268,7 @@ function uPrize(tg,w){let g=tg||upGift(w),rest=w;if(g){INV.push(g);invSave();res
 function uResClose(){const o=document.getElementById('urs');if(o)o.remove();if($('utg'))uInfo()}
 function uResSell(g){const k=INV.indexOf(g);if(k<0){uResClose();return}INV.splice(k,1);invSave();setBal(bal+(NFTP[g]||0));toast('Продано за '+pf(NFTP[g]||0)+' TON');uResClose()}
 function uResUp(g){uResClose();if(BM!='nft')bxMode('nft');bxSel(g);U.tgt=null;U.sig=null;uInfo()}
-function uResult(win,o){if(!$('ust'))return;const old=document.getElementById('urs');if(old)old.remove();
+function uResult(win,o){return;/* окно результата отключено: чтобы вернуть, удалите этот return */const old=document.getElementById('urs');if(old)old.remove();
  if(!document.getElementById('urs-css')){const st=document.createElement('style');st.id='urs-css';st.textContent=`.urs{position:fixed;inset:0;background:#000b;display:flex;align-items:center;justify-content:center;z-index:60;padding:16px;animation:ursf .2s}@keyframes ursf{from{opacity:0}}
  .urc{position:relative;width:min(360px,100%);background:linear-gradient(#272d58,#1c2145);border:1.5px solid #3a4180;border-radius:30px;padding:20px 18px 18px;text-align:center;animation:ursp .28s cubic-bezier(.2,.9,.3,1.2)}@keyframes ursp{from{transform:scale(.88);opacity:0}}
  .urc.l{border-color:#ff4d6d;box-shadow:0 0 28px #ff4d6d55,inset 0 0 22px #ff4d6d22}.urc.w{box-shadow:0 0 28px #6c63ff44}
@@ -1151,7 +1339,7 @@ const PLN=['Низкий','Средний','Высокий'];
 function plCol(m){return m>=10?'#ff4d6d':m>=3?'#ff7a4a':m>=1.4?'#ffb020':m>=1?'#ffd166':'#8c80ff'}
 function plinko(){
  PL.balls=[];PL.pulse={};PL.last=0;
- $('view').innerHTML='<style>.pls{border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#3a2a8a88,transparent 65%),linear-gradient(#10132c,#080b1e);border:1px solid #ffffff1a;box-shadow:inset 0 0 40px #0009,0 10px 26px #0007}#plc{display:block;width:100%;height:clamp(230px,calc(100dvh - 520px),380px)}</style><div class="pls"><canvas id="plc"></canvas></div><div class="hist" id="plh"></div><div class="msg" id="msg">&nbsp;</div>'+betBox()+'<div class="row" style="margin:8px 0;flex-wrap:nowrap">'+PLN.map((n,i)=>`<button class="chip${i==PL.risk?' on':''}" style="flex:1;padding:8px 0" onclick="plRisk(${i})">${n}</button>`).join('')+'</div><button class="btn" id="plb" onclick="plDrop()">Бросить шар</button></div>';
+ $('view').innerHTML='<style>.pls{border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#3a2a8a88,transparent 65%),linear-gradient(#10132c,#080b1e);border:1px solid #ffffff1a;box-shadow:inset 0 0 40px #0009,0 10px 26px #0007}#plc{display:block;width:100%;height:clamp(230px,calc(100dvh - 520px),380px)}</style><div class="pls"><canvas id="plc"></canvas></div><div class="hist" id="plh"></div><div class="msg" id="msg">&nbsp;</div>'+betBox()+'<div class="row" style="margin:8px 0;flex-wrap:nowrap">'+PLN.map((n,i)=>`<button class="chip${i==PL.risk?' on':''}" style="flex:1;padding:8px 0" onclick="plRisk(${i})">${n}</button>`).join('')+'</div><button class="btn" id="plb" onclick="plDrop()">Сделать ставку</button></div>';
  plHist();timer=requestAnimationFrame(plLoop)}
 const plBusy=()=>cur==='plinko'&&PL.balls.length>0;
 function plLock(v){document.querySelectorAll('.chip[onclick^="plRisk"],#bet,.bxt .chip,.bxr .chip,.bxn').forEach(b=>{b.disabled=v;b.style.opacity=v?.5:1})}
@@ -1331,10 +1519,11 @@ function wLoop(now){
  let bt,dis=false;
  if(W.phase!='bet'){bt=W.my?'Ждём результат':'Ожидание раунда';dis=true}
  else if(W.my){bt='Ставка принята · x'+wx(W.my.mult);dis=true}
- else{wBetIn();bt=(BM!='nft'&&W.bet>bal+1e-9)?'Пополнить баланс':'Поставить '+fmtN(W.bet)}
+ else{bt='Сделать ставку'}
  const k=bt+dis;if(k!==W.lastBtn){W.lastBtn=k;const m=$('wmain');m.textContent=bt;m.classList.toggle('dis',dis)}
  timer=requestAnimationFrame(wLoop)}
 
+bbGuard('mAct',()=>!M.on);bbGuard('rAct',()=>R.cd&&!R.bet);bbGuard('aBet',()=>A.phase=='bet'&&!A.my);bbGuard('uGo',()=>!U.busy);bbGuard('plDrop',()=>!PL.balls.length);bbGuard('dGo',()=>!D.busy);bbGuard('wPlace',()=>W.phase=='bet'&&!W.my);
 setBal(1000);go('home');
 </script><script>try{var tg=window.Telegram&&Telegram.WebApp;if(tg){tg.ready();tg.expand();if(tg.disableVerticalSwipes)tg.disableVerticalSwipes()}}catch(e){}</script>
 <script id="admin-panel">
@@ -1647,4 +1836,6 @@ function onClick(e){var el=e.target.closest('[data-a]');if(!el||el.tagName==='SE
 })();
 
 </script>
+
+
 </body></html>
